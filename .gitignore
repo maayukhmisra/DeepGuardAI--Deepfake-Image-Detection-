@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+dataset/
+static/uploads/*
+.autotypescript/
+tempCodeRunnerFile.py

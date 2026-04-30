@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepGuardAI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">DeepGuardAI</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">How it Works</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>DeepGuardAI</h1>
+    <p>AI Deepfake Detection System</p>
+</section>
+
+<section class="upload-card">
+    <h2>Upload Image</h2>
+    <p class="subtitle">Choose an image to detect whether it is Real or Fake</p>
+
+    <form id="uploadForm" enctype="multipart/form-data">
+
+<label class="upload-box">
+    <input type="file" id="fileInput" name="file" required>
+    <p>Click to Upload Image</p>
+</label>
+
+<img id="preview" class="preview" alt="Image Preview">
+
+<button type="submit" class="btn">Detect Deepfake</button>
+
+</form>
+
+    <div id="resultBox" class="result hidden">
+        <h3>Detection Result</h3>
+        <span id="resultBadge" class="badge"></span>
+        <p id="confidenceText"></p>
+    </div>
+</section>
+
+<section id="about" class="info-section">
+    <h2>About</h2>
+    <p>
+        DeepGuardAI is a simple deepfake image detection web application created for academic learning and demonstration.
+    </p>
+</section>
+
+<section id="work" class="info-section">
+    <h2>How it Works</h2>
+    <p>
+        Upload an image, the Flask backend processes it using the trained model, and the result is displayed as Real or Fake.
+    </p>
+</section>
+
+<footer>
+    <p>Created by Maayukh Misra & Ayushi Negi | DeepGuardAI Project</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
